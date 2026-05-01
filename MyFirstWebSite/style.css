@@ -1,0 +1,51 @@
+/* -- 1. سەرەتا گۆڕینی فۆنت بۆ ئەوەی کوردییەکە زۆر جوان دەربکەوێت -- */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap');
+
+body {
+    /* ڕەنگی پاشبنەمایەکی پەمەیی زۆر کاڵ و نەرم */
+    background-color: #fff0f5; 
+    font-family: 'Noto Naskh+Arabic', serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    direction: rtl; /* بۆ ئەوەی نووسینەکان لە ڕاستەوە بۆ چەپ بن */
+}
+
+/* -- 2. جوانکردنی نووسینەکان (Headings) -- */
+h1 {
+    /* ڕەنگی پەمەیی تۆخ و شیک */
+    color: #ff69b4; 
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3); /* سێبەرێکی کەم */
+}
+
+/* -- 3. جوانکردنی دوگمەکە (Button) بۆ ئەوەی زۆر شیرین بێت -- */
+button {
+    /* پەمەیی مۆدێرن */
+    background-color: #ff85a1; 
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px; /* گۆشەکان زۆر بە گەورەیی خڕ دەکەین */
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 133, 161, 0.4); /* سێبەری خوارەوە */
+    transition: all 0.3s ease; /* بۆ ئەوەی جوڵەکان نەرم بن */
+}
+
+/* کاتێک ماوس دەبرێتە سەری */
+button:hover {
+    background-color: #ff69b4; /* ڕەنگەکەی کەمێک تۆخ دەبێت */
+    box-shadow: 0 6px 20px rgba(255, 105, 180, 0.6); /* سێبەرەکەی گەورەتر دەبێت */
+    transform: translateY(-2px); /* کەمێک دێتە سەرەوە */
+}
+
+/* کاتێک کلیکی لەسەر دەکرێت */
+button:active {
+    transform: translateY(1px); /* کەمێک دەچێتە خوارەوە */
+}
